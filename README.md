@@ -33,7 +33,7 @@ backend/
 
 ### **1. Cloner le projet**
 ```bash
-git clone https://github.com/ton-repo/backend-ai.git
+git clone git@github.com:MrConrad12/backen-ai.git
 cd backend-ai
 ```
 
