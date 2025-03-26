@@ -1,0 +1,10 @@
+version: "3.9"
+
+services:
+  backend:
+    build: .
+    container_name: fastapi_backend
+    ports:
+      - "8001:8001"
+    env_file:
+      - .env
